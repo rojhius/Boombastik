@@ -3,7 +3,7 @@
 Juego de batalla de bombas para el navegador, a pantalla completa.
 
 - 14 luchadores
-- 10 arenas, cada una con su música, su ambiente y algunas con peligros especiales
+- 20 arenas, cada una con su música, su ambiente y algunas con peligros especiales
 - 8 modos de juego: Batalla, Historia, Cazador de monedas, Supervivencia, Muerte súbita, Rey de la colina, Captura la bandera y Fantasmas vengativos
 - Rivales controlados por la CPU con tres niveles de dificultad
 - Controles de teclado y táctiles
