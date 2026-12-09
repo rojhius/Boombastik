@@ -28,3 +28,4 @@ En el móvil aparecen una cruceta y un botón de bomba.
 - `cover.jpg`: portada de la pantalla de inicio
 - `modes.jpg`: fondo del menú de modos
 - `sprites/`: imágenes de los luchadores
+- `favicon.png`, `icon-192.png`, `icon-512.png`, `apple-touch-icon.png`: icono del juego (el vikingo)
